@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SantDiet - Tu dietética de confianza. Alimentación saludable y natural.">
+    <title>SantDiet | Alimentación Saludable y Natural</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar" role="navigation" aria-label="Navegación principal">
+        <div class="sidebar__inner">
+            <!-- Logo -->
+            <div class="sidebar__header">
+                <a href="#hero" class="sidebar__logo" aria-label="SantDiet - Inicio">
+                    <span class="sidebar__logo-icon" aria-hidden="true">🌿</span>
+                    <span class="sidebar__logo-text">SantDiet</span>
+                </a>
+                <!-- Toggle button for desktop -->
+                <button class="sidebar__toggle" id="sidebarToggle" aria-label="Colapsar menú" aria-expanded="true">
+                    <span class="sidebar__toggle-icon" aria-hidden="true">‹</span>
+                </button>
+            </div>
+
+            <!-- Navigation links -->
+            <nav class="sidebar__nav" aria-label="Secciones principales">
+                <ul class="sidebar__menu" role="menubar">
+                    <li role="none">
+                        <a href="#hero" class="sidebar__link" role="menuitem" data-section="hero">
+                            <span class="sidebar__link-icon" aria-hidden="true">🏠</span>
+                            <span class="sidebar__link-text">Inicio</span>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="#about" class="sidebar__link" role="menuitem" data-section="about">
+                            <span class="sidebar__link-icon" aria-hidden="true">ℹ️</span>
+                            <span class="sidebar__link-text">Sobre nosotros</span>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="#catalog" class="sidebar__link" role="menuitem" data-section="catalog">
+                            <span class="sidebar__link-icon" aria-hidden="true">📦</span>
+                            <span class="sidebar__link-text">Catálogo</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Mobile close button (only visible on mobile) -->
+            <button class="sidebar__close" id="sidebarClose" aria-label="Cerrar menú" aria-hidden="true">
+                <span class="sidebar__close-icon" aria-hidden="true">✕</span>
+            </button>
+        </div>
+
+        <!-- Overlay for mobile drawer -->
+        <div class="sidebar__overlay" id="sidebarOverlay" aria-hidden="true"></div>
+    </aside>
+
+    <!-- Main content wrapper -->
+    <div class="main-wrapper" id="mainWrapper">
+        <main>
+            <!-- 1. HERO / PORTADA - Rediseñado -->
+            <section class="hero" id="hero" aria-labelledby="hero-title">
+                <div class="hero__background" aria-hidden="true">
+                    <div class="hero__bg-image" aria-hidden="true"></div>
+                    <div class="hero__overlay" aria-hidden="true"></div>
+                </div>
+                
+                <div class="hero__floating-cards" aria-hidden="true">
+                    <!-- Tarjeta flotante 1 -->
+                    <article class="float-card float-card--1" data-reveal="fade-up-right" data-reveal-delay="200">
+                        <div class="float-card__image" aria-hidden="true">
+                            <span class="float-card__placeholder-icon">🥗</span>
+                        </div>
+                        <div class="float-card__content">
+                            <span class="float-card__category">Categoría 1</span>
+                            <h3 class="float-card__name">Nombre de categoría</h3>
+                            <span class="float-card__indicator" aria-hidden="true">
+                                <span class="float-card__dot"></span>
+                            </span>
+                        </div>
+                    </article>
+                    
+                    <!-- Tarjeta flotante 2 -->
+                    <article class="float-card float-card--2" data-reveal="fade-up-right" data-reveal-delay="350">
+                        <div class="float-card__image" aria-hidden="true">
+                            <span class="float-card__placeholder-icon">🌰</span>
+                        </div>
+                        <div class="float-card__content">
+                            <span class="float-card__category">Categoría 2</span>
+                            <h3 class="float-card__name">Nombre de categoría</h3>
+                            <span class="float-card__indicator" aria-hidden="true">
+                                <span class="float-card__dot"></span>
+                            </span>
+                        </div>
+                    </article>
+                    
+                    <!-- Tarjeta flotante 3 -->
+                    <article class="float-card float-card--3" data-reveal="fade-up-right" data-reveal-delay="500">
+                        <div class="float-card__image" aria-hidden="true">
+                            <span class="float-card__placeholder-icon">🍯</span>
+                        </div>
+                        <div class="float-card__content">
+                            <span class="float-card__category">Categoría 3</span>
+                            <h3 class="float-card__name">Nombre de categoría</h3>
+                            <span class="float-card__indicator" aria-hidden="true">
+                                <span class="float-card__dot"></span>
+                            </span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="container hero__content">
+                    <div class="hero__text" data-reveal="fade-up">
+                        <p class="hero__eyebrow">
+                            <span class="hero__eyebrow-line" aria-hidden="true"></span>
+                            ALIMENTACIÓN NATURAL Y CONSCIENTE
+                        </p>
+                        <h1 id="hero-title" class="hero__title">
+                            Todo lo que tu <em class="hero__highlight">cuerpo</em> necesita,<br>en un solo lugar.
+                        </h1>
+                        <p class="hero__subtitle">
+                            Productos naturales, ecológicos y de calidad seleccionados para cuidar tu bienestar cada día.
+                        </p>
+                        <div class="hero__cta-group" data-reveal="fade-up" data-reveal-delay="150">
+                            <a href="#catalog" class="btn btn--primary hero__cta hero__cta--primary">Ver catálogo</a>
+                            <a href="#about" class="btn btn--outline hero__cta hero__cta--secondary">Sobre nosotros</a>
+                        </div>
+                        <div class="hero__stats" data-reveal="fade-up" data-reveal-delay="300">
+                            <div class="hero__stat">
+                                <span class="hero__stat-value">+40</span>
+                                <span class="hero__stat-label">Marcas</span>
+                            </div>
+                            <div class="hero__stat-divider" aria-hidden="true"></div>
+                            <div class="hero__stat">
+                                <span class="hero__stat-value">100+</span>
+                                <span class="hero__stat-label">Productos</span>
+                            </div>
+                            <div class="hero__stat-divider" aria-hidden="true"></div>
+                            <div class="hero__stat">
+                                <span class="hero__stat-value">24h</span>
+                                <span class="hero__stat-label">Envíos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero__scroll-indicator" aria-hidden="true">
+                    <span class="hero__scroll-mouse"></span>
+                    <span class="hero__scroll-arrow"></span>
+                </div>
+            </section>
+
+            <!-- 2. SOBRE NOSOTROS -->
+            <section class="about" id="about" aria-labelledby="about-title">
+                <div class="container">
+                    <header class="section-header" data-reveal="fade-up">
+                        <h2 id="about-title" class="section__title">Sobre nosotros</h2>
+                        <p class="section__subtitle">Conoce nuestra filosofía y compromiso</p>
+                    </header>
+                    <div class="about__grid" data-reveal="fade-up">
+                        <div class="about__content">
+                            <p class="about__text">
+                                En <strong>SantDiet</strong> creemos que una alimentación consciente es la base de una vida plena. Desde nuestros inicios, nos dedicamos a seleccionar los mejores productos naturales, ecológicos y de proximidad para ofrecerte alternativas saludables sin renunciar al sabor.
+                            </p>
+                            <p class="about__text">
+                                Trabajamos directamente con productores locales y proveedores de confianza que comparten nuestros valores: sostenibilidad, transparencia y respeto por el medio ambiente. Cada producto que llega a nuestras estanterías pasa por un riguroso proceso de selección.
+                            </p>
+                            <p class="about__text">
+                                Nuestro equipo está formado por nutricionistas y asesores especializados que te acompañan en tu camino hacia unos hábitos más saludables, resolviendo dudas y recomendando lo mejor para ti.
+                            </p>
+                        </div>
+                        <div class="about__image-wrapper" aria-hidden="true">
+                            <div class="about__image-placeholder" data-reveal="fade-in">
+                                <span class="about__placeholder-icon" aria-hidden="true">📷</span>
+                                <p class="about__placeholder-text">Fotografía del local / equipo</p>
+                                <p class="about__placeholder-hint">Reemplazar por imagen real (recomendado: 600x800px)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. CATÁLOGO - Rediseñado -->
+            <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+                <div class="container">
+                    <header class="section-header catalog__header" data-reveal="fade-up">
+                        <span class="catalog__badge">
+                            <span class="catalog__badge-icon" aria-hidden="true">◆</span>
+                            NUESTRO CATÁLOGO
+                        </span>
+                        <h2 id="catalog-title" class="section__title catalog__title">
+                            Explorá por <em class="catalog__title-highlight">categoría</em>
+                        </h2>
+                        <p class="section__subtitle catalog__subtitle">
+                            Descubre nuestra selección organizada para que encuentres lo que buscas fácilmente.
+                        </p>
+                    </header>
+
+                    <!-- Grid de categorías estilo bento/asimétrico -->
+                    <div class="catalog__grid" role="list" aria-label="Categorías de productos">
+                        <!-- Tarjeta grande (featured) -->
+                        <article class="category-card category-card--featured" role="listitem" data-reveal="fade-up" data-reveal-delay="100">
+                            <div class="category-card__image-wrapper">
+                                <div class="category-card__image-placeholder" aria-hidden="true">
+                                    <span class="category-card__placeholder-icon">🥗</span>
+                                </div>
+                                <div class="category-card__overlay" aria-hidden="true"></div>
+                            </div>
+                            <div class="category-card__content">
+                                <div class="category-card__info">
+                                    <h3 class="category-card__name">Categoría destacada</h3>
+                                    <span class="category-card__count">24 productos</span>
+                                </div>
+                                <button class="category-card__btn" type="button" aria-label="Ver Categoría destacada">
+                                    <span class="category-card__btn-icon" aria-hidden="true">→</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Tarjetas normales -->
+                        <article class="category-card" role="listitem" data-reveal="fade-up" data-reveal-delay="200">
+                            <div class="category-card__image-wrapper">
+                                <div class="category-card__image-placeholder" aria-hidden="true">
+                                    <span class="category-card__placeholder-icon">🌰</span>
+                                </div>
+                                <div class="category-card__overlay" aria-hidden="true"></div>
+                            </div>
+                            <div class="category-card__content">
+                                <div class="category-card__info">
+                                    <h3 class="category-card__name">Categoría 2</h3>
+                                    <span class="category-card__count">18 productos</span>
+                                </div>
+                                <button class="category-card__btn" type="button" aria-label="Ver Categoría 2">
+                                    <span class="category-card__btn-icon" aria-hidden="true">→</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <article class="category-card" role="listitem" data-reveal="fade-up" data-reveal-delay="300">
+                            <div class="category-card__image-wrapper">
+                                <div class="category-card__image-placeholder" aria-hidden="true">
+                                    <span class="category-card__placeholder-icon">🍯</span>
+                                </div>
+                                <div class="category-card__overlay" aria-hidden="true"></div>
+                            </div>
+                            <div class="category-card__content">
+                                <div class="category-card__info">
+                                    <h3 class="category-card__name">Categoría 3</h3>
+                                    <span class="category-card__count">32 productos</span>
+                                </div>
+                                <button class="category-card__btn" type="button" aria-label="Ver Categoría 3">
+                                    <span class="category-card__btn-icon" aria-hidden="true">→</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <article class="category-card" role="listitem" data-reveal="fade-up" data-reveal-delay="400">
+                            <div class="category-card__image-wrapper">
+                                <div class="category-card__image-placeholder" aria-hidden="true">
+                                    <span class="category-card__placeholder-icon">🍵</span>
+                                </div>
+                                <div class="category-card__overlay" aria-hidden="true"></div>
+                            </div>
+                            <div class="category-card__content">
+                                <div class="category-card__info">
+                                    <h3 class="category-card__name">Categoría 4</h3>
+                                    <span class="category-card__count">15 productos</span>
+                                </div>
+                                <button class="category-card__btn" type="button" aria-label="Ver Categoría 4">
+                                    <span class="category-card__btn-icon" aria-hidden="true">→</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <article class="category-card" role="listitem" data-reveal="fade-up" data-reveal-delay="500">
+                            <div class="category-card__image-wrapper">
+                                <div class="category-card__image-placeholder" aria-hidden="true">
+                                    <span class="category-card__placeholder-icon">🥜</span>
+                                </div>
+                                <div class="category-card__overlay" aria-hidden="true"></div>
+                            </div>
+                            <div class="category-card__content">
+                                <div class="category-card__info">
+                                    <h3 class="category-card__name">Categoría 5</h3>
+                                    <span class="category-card__count">21 productos</span>
+                                </div>
+                                <button class="category-card__btn" type="button" aria-label="Ver Categoría 5">
+                                    <span class="category-card__btn-icon" aria-hidden="true">→</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <article class="category-card" role="listitem" data-reveal="fade-up" data-reveal-delay="600">
+                            <div class="category-card__image-wrapper">
+                                <div class="category-card__image-placeholder" aria-hidden="true">
+                                    <span class="category-card__placeholder-icon">🍫</span>
+                                </div>
+                                <div class="category-card__overlay" aria-hidden="true"></div>
+                            </div>
+                            <div class="category-card__content">
+                                <div class="category-card__info">
+                                    <h3 class="category-card__name">Categoría 6</h3>
+                                    <span class="category-card__count">12 productos</span>
+                                </div>
+                                <button class="category-card__btn" type="button" aria-label="Ver Categoría 6">
+                                    <span class="category-card__btn-icon" aria-hidden="true">→</span>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- CTA final del catálogo -->
+                    <div class="catalog__cta-wrapper" data-reveal="fade-up" data-reveal-delay="700">
+                        <a href="#catalog" class="btn btn--primary catalog__cta">Ver catálogo completo <span aria-hidden="true">→</span></a>
+                        <p class="catalog__cta-note">122 productos disponibles</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer minimal -->
+        <footer class="footer" role="contentinfo">
+            <div class="container">
+                <p class="footer__copyright">&copy; 2025 SantDiet. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
